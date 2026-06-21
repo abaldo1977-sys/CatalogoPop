@@ -1,0 +1,11 @@
+# pattern,tag,weight
+auth.py,auth,1.0
+backend.py,api,1.0
+pedidos_db.py,data_integrity,0.8
+stock_*.py,stock_integrity,0.8
+backend_app/schemas.py,input_validation,0.8
+supabase_schema.sql,data_model,0.8
+render.yaml,deployment,0.6
+Procfile,deployment,0.6
+.env.example,secrets_config,0.6
+catalogo/src/App.jsx,frontend_auth,0.7

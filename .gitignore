@@ -1,0 +1,49 @@
+# Data snapshots y logs
+data/
+*.log
+
+# Docs funcionales (contexto, no código)
+*.pdf
+*.docx
+preview GET DATA PEDEVE.txt
+REPORTES PEDEVE SULG/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.codex_deps/
+.codex_pydeps/
+.codex_pydeps_audit/
+.env
+.env.*
+!.env.example
+!catalogo/.env.production
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# Fotos y stock slim sincronizados desde SULG (se regeneran con sulg_sync.py)
+catalogo/public/fotos/
+catalogo/public/data/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code (local overrides)
+.claude/settings.local.json
+
+.claude/worktrees/
+
+# Artefactos temporales de tests locales
+tests/tmp*/
+output/playwright/

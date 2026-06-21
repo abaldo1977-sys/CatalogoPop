@@ -1,0 +1,264 @@
+{
+  "generated_at": "2026-05-03T16:10:46.996810+00:00",
+  "repo": "C:\\Users\\Javo\\Projects\\Codex-Sistema_Gestion_POP",
+  "parameters": {
+    "since": "24 months ago",
+    "until": null,
+    "half_life_days": 180.0,
+    "bus_factor_threshold": 1,
+    "stale_days": 365,
+    "owner_threshold": 0.5,
+    "sensitive_config": "docs\\security\\sensitive-rules.csv",
+    "identity": "author",
+    "date_field": "author",
+    "include_merges": false,
+    "cochange_enabled": true,
+    "cochange_max_files": 50,
+    "cochange_min_count": 2,
+    "cochange_min_jaccard": 0.05,
+    "cochange_default_excludes": true,
+    "cochange_excludes": [
+      "**/Cargo.lock",
+      "**/Cargo.toml",
+      "**/package-lock.json",
+      "**/yarn.lock",
+      "**/pnpm-lock.yaml",
+      "**/go.sum",
+      "**/go.mod",
+      "**/Gemfile.lock",
+      "**/Pipfile.lock",
+      "**/poetry.lock",
+      "**/composer.lock",
+      "**/.github/**",
+      "**/.gitignore",
+      "**/.gitattributes",
+      "**/.gitmodules",
+      "**/.editorconfig",
+      "**/.vscode/**",
+      "**/.idea/**"
+    ],
+    "author_default_excludes": true,
+    "author_exclude_regexes": [
+      "dependabot"
+    ],
+    "community_top_owners": 5
+  },
+  "orphaned_sensitive_code": [],
+  "hidden_owners": [
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of frontend_auth code",
+      "category": "frontend_auth",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of auth code",
+      "category": "auth",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of api code",
+      "category": "api",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of data_integrity code",
+      "category": "data_integrity",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of stock_integrity code",
+      "category": "stock_integrity",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of data_model code",
+      "category": "data_model",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of input_validation code",
+      "category": "input_validation",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of secrets_config code",
+      "category": "secrets_config",
+      "share": 1.0
+    },
+    {
+      "person": "jfensterseifer@gmail.com",
+      "name": "Javier Fensterseifer",
+      "controls": "100% of deployment code",
+      "category": "deployment",
+      "share": 1.0
+    }
+  ],
+  "bus_factor_hotspots": [
+    {
+      "path": "catalogo/src/App.jsx",
+      "bus_factor": 1,
+      "last_touch": "2026-05-03T12:47:39-03:00",
+      "sensitivity_tags": [
+        "frontend_auth"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "auth.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T22:32:13-03:00",
+      "sensitivity_tags": [
+        "auth"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "backend.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T22:32:13-03:00",
+      "sensitivity_tags": [
+        "api"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "pedidos_db.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T22:32:13-03:00",
+      "sensitivity_tags": [
+        "data_integrity"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "stock_reservas.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T22:32:13-03:00",
+      "sensitivity_tags": [
+        "stock_integrity"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "supabase_schema.sql",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T22:32:13-03:00",
+      "sensitivity_tags": [
+        "data_model"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "backend_app/schemas.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T20:32:00-03:00",
+      "sensitivity_tags": [
+        "input_validation"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "stock_transferencias.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T15:27:20-03:00",
+      "sensitivity_tags": [
+        "stock_integrity"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "stock_depositos.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T11:33:17-03:00",
+      "sensitivity_tags": [
+        "stock_integrity"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "stock_db.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T11:05:06-03:00",
+      "sensitivity_tags": [
+        "stock_integrity"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "stock_productos.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-26T11:05:06-03:00",
+      "sensitivity_tags": [
+        "stock_integrity"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "stock_movimientos.py",
+      "bus_factor": 1,
+      "last_touch": "2026-04-25T16:23:39-03:00",
+      "sensitivity_tags": [
+        "stock_integrity"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": ".env.example",
+      "bus_factor": 1,
+      "last_touch": "2026-04-24T21:11:48-03:00",
+      "sensitivity_tags": [
+        "secrets_config"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "Procfile",
+      "bus_factor": 1,
+      "last_touch": "2026-04-24T20:49:03-03:00",
+      "sensitivity_tags": [
+        "deployment"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    },
+    {
+      "path": "render.yaml",
+      "bus_factor": 1,
+      "last_touch": "2026-04-24T20:49:03-03:00",
+      "sensitivity_tags": [
+        "deployment"
+      ],
+      "top_owner": "jfensterseifer@gmail.com"
+    }
+  ],
+  "stats": {
+    "commits": 33,
+    "commits_seen": 33,
+    "commits_excluded_identities": 0,
+    "commits_excluded_merges": 0,
+    "edges": 178,
+    "people": 1,
+    "files": 76,
+    "cochange_pairs_total": 1093,
+    "cochange_edges": 88,
+    "cochange_commits_used": 25,
+    "cochange_commits_skipped": 0,
+    "cochange_commits_filtered": 0,
+    "cochange_files_excluded": 6
+  }
+}

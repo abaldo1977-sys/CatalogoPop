@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: dreamco-pop-backend
+    runtime: python
+    # Free plan: duerme tras 15 min sin trafico; primer request tarda ~30-60s en despertar.
+    plan: free
+    # Render setea $PORT automaticamente; el comando usa 0.0.0.0 para exponer.
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend:app --host 0.0.0.0 --port $PORT
+    envVars:
+      # Las credenciales SMTP y SULG se setean en el dashboard de Render, no aca.
+      # Este archivo se commitea a git, no puede tener secrets.
+      - key: PYTHON_VERSION
+        value: "3.14"
+      - key: FRONTEND_URL
+        sync: false  # configurar manualmente en el dashboard con la URL de Cloudflare Pages
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: PEDIDO_FROM
+        sync: false
+      - key: PEDIDO_TO
+        sync: false
+      # SULG_* solo si se va a correr el sync desde Render (por ahora no, se corre local)
